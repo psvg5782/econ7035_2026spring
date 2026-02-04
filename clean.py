@@ -25,4 +25,4 @@ if __name__ == '__main__':
     cleaned.to_csv(args.output, index=False)
 
     #Task3
-    print(f"The shape of of the output file: {cleaned.shape}")
+    print("Output file shape:", df_cleaned.shape)
